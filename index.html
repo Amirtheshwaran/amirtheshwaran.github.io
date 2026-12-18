@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Amirthesh | Software Engineer &amp; Game Developer, MS CS @ UNC Charlotte</title>
-<meta name="description" content="Portfolio of Amirtheshwaran Navaneethakrishnan (Amir), a software engineer and game developer pursuing his MS in Computer Science at UNC Charlotte. Full-stack, cloud, and ML projects built with Java, React, Spring Boot, and AWS.">
+<title>Amirthesh | Software Engineer · Backend, Cloud Infrastructure &amp; Applied AI</title>
+<meta name="description" content="Portfolio of Amirtheshwaran Navaneethakrishnan (Amir), MS in Computer Science at UNC Charlotte (May 2027). Backend systems, cloud infrastructure, developer tools, applied AI, and games.">
 <meta name="theme-color" content="#0b101b">
 <link rel="canonical" href="https://amirtheshwaran.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070c16'/%3E%3Cpath d='M14 52 L32 12 L50 52 M21.5 36 H42.5' stroke='%239ecbf0' stroke-width='4' fill='none'/%3E%3C/svg%3E">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://amirtheshwaran.github.io/">
-<meta property="og:title" content="Amirthesh | Software Engineer &amp; Game Developer, MS CS @ UNC Charlotte">
-<meta property="og:description" content="Full-stack, cloud, and ML projects built with Java, React, Spring Boot, and AWS. Currently an MS CS student at UNC Charlotte, open to SDE and game development roles.">
+<meta property="og:title" content="Amirthesh | Software Engineer · Backend, Cloud Infrastructure &amp; Applied AI">
+<meta property="og:description" content="MS CS at UNC Charlotte (May 2027). Backend systems, GCP/GKE cloud infrastructure, developer tooling, applied AI, and game development.">
 <meta property="og:image" content="https://amirtheshwaran.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Amirthesh | Software Engineer &amp; Game Developer, MS CS @ UNC Charlotte">
-<meta name="twitter:description" content="Full-stack, cloud, and ML projects built with Java, React, Spring Boot, and AWS. Also builds games in Unity and GameMaker.">
+<meta name="twitter:title" content="Amirthesh | Software Engineer · Backend, Cloud Infrastructure &amp; Applied AI">
+<meta name="twitter:description" content="MS CS at UNC Charlotte (May 2027). Backend systems, cloud infrastructure, applied AI, and games built in Unity and GameMaker.">
 <meta name="twitter:image" content="https://amirtheshwaran.github.io/og-image.png">
 
 <script type="application/ld+json">
@@ -29,15 +29,17 @@
   "name": "Amirtheshwaran Navaneethakrishnan",
   "alternateName": "Amir",
   "url": "https://amirtheshwaran.github.io/",
-  "jobTitle": ["Software Engineer", "Game Developer"],
+  "jobTitle": ["Software Engineer", "Backend Systems, Cloud Infrastructure & Applied AI"],
   "email": "mailto:amirthesh14@gmail.com",
   "sameAs": [
     "https://github.com/Amirtheshwaran",
     "https://www.linkedin.com/in/amirtheshn/",
-    "https://amirtheshwaran.github.io/gamedev/"
+    "https://amirtheshwaran.github.io/gamedev/",
+    "https://steamcommunity.com/id/Rentakun",
+    "https://www.twitch.tv/renitsun"
   ],
   "alumniOf": [
-    { "@type": "CollegeOrUniversity", "name": "UNC Charlotte" },
+    { "@type": "CollegeOrUniversity", "name": "University of North Carolina at Charlotte" },
     { "@type": "CollegeOrUniversity", "name": "SRM Institute of Science and Technology" }
   ]
 }
@@ -152,12 +154,13 @@ html.touch #spacer{display:none}
   white-space:nowrap;pointer-events:none;
 }
 @media (max-width:560px){
-  .hero-name{font-size:clamp(2.2rem,13vw,3.4rem)}
+  .hero-name{font-size:clamp(1.75rem,9.8vw,3.4rem)}
 }
 .hero-meta{
   position:absolute;left:28px;bottom:30px;z-index:12;
   font-size:10px;letter-spacing:.22em;color:var(--dim);
   display:flex;flex-direction:column;gap:4px;
+  text-shadow:0 1px 6px rgba(11,16,27,.9);
 }
 .hero-meta em{font-style:normal;color:var(--faint)}
 .hero-scroll{
@@ -182,6 +185,12 @@ html.touch #spacer{display:none}
   display:flex;flex-direction:column;align-items:center;gap:7px;white-space:nowrap;
 }
 .hero-jp span{font-size:9px;letter-spacing:.4em;color:var(--faint)}
+@media (max-width:760px){
+  .hero-meta{left:18px;right:18px;font-size:9.5px;color:#eef2f7}
+  .hero-meta em{color:#dce3ec}
+  .hero-jp{color:#f4f7fb;text-shadow:0 1px 8px rgba(11,16,27,.95)}
+  .hero-jp span{color:#dce3ec}
+}
 @media (max-width:1100px){.hero-coord{display:none}}
 
 /* ================= section shell ================= */
@@ -355,6 +364,7 @@ a.wcard-tilt{color:inherit;cursor:pointer}
   .wcard-tilt{transform:none!important}
   .wcard .wcard-tilt{border-color:rgba(255,255,255,.3)}
   .wcard-prev{height:150px}
+  .works-hint{bottom:62px;white-space:nowrap;font-size:8.5px;letter-spacing:.24em}
 }
 
 /* ================= about ================= */
@@ -464,7 +474,7 @@ a.wcard-tilt{color:inherit;cursor:pointer}
 
 </head>
 <body>
-<h1 class="visually-hidden">Amirthesh, Amirtheshwaran Navaneethakrishnan. Software engineer and game developer, MS Computer Science at UNC Charlotte.</h1>
+<h1 class="visually-hidden">Amirtheshwaran Navaneethakrishnan (Amir). Software Engineer working on backend systems, cloud infrastructure, and applied AI. MS Computer Science at UNC Charlotte.</h1>
 
 <!-- ================= intro veil ================= -->
 <div id="intro" aria-hidden="true">
@@ -499,9 +509,9 @@ a.wcard-tilt{color:inherit;cursor:pointer}
     <div class="hero-art" aria-hidden="true"></div>
     <div class="hero-name" aria-hidden="true">AMIRTHESH</div>
     <div class="hero-meta">
-      <span>SOFTWARE ENGINEER / GAME DEV</span>
+      <span>SOFTWARE ENGINEER</span>
+      <span><em>BACKEND SYSTEMS · CLOUD INFRASTRUCTURE · APPLIED AI</em></span>
       <span><em>MS CS · UNC CHARLOTTE · MAY 2027</em></span>
-      <span><em>FULL-STACK / JAVA / REACT / UNITY / AWS</em></span>
     </div>
     <div class="hero-scroll">SCROLL</div>
     <div class="hero-jp">アミルテシュ<span>ソフトウェア エンジニア</span></div>
@@ -517,77 +527,78 @@ a.wcard-tilt{color:inherit;cursor:pointer}
     <div id="carousel">
 
           <article class="wcard" data-i="0">
-            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/anonu-remake" target="_blank" rel="noopener">
-              <div class="wcard-prev prev-anonu" data-glyph="FIG.01"></div>
+            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/a11yforge" target="_blank" rel="noopener">
+              <div class="wcard-prev prev-dna" data-glyph="FIG.01"></div>
               <div class="wcard-body">
-                <span class="wcard-date">2026 · SHIPPED</span>
-                <h3 class="wcard-title">ANONU</h3>
-                <p class="wcard-desc">Campus microblog built in React Native with Firebase for auth, Firestore, and storage. Posts can go out anonymous or under your name, per post, and every post carries an expiry from one hour to 48 hours so the feed doesn't turn into a permanent record. Firestore and Storage security rules handle access control instead of a custom backend, and moderation runs through a reports queue rather than pre-screening every post. Around 50 to 100 people use it every day.</p>
-                <div class="wcard-tags"><i>react_native</i><i>firebase</i><i>firestore</i></div>
+                <span class="wcard-date">2026</span>
+                <h3 class="wcard-title">A11YFORGE</h3>
+                <p class="wcard-desc">Detects accessibility issues with Playwright and axe-core, maps failures to source code, and proposes targeted repairs checked by browser replay, builds, and regression tests.</p>
+                <div class="wcard-tags"><i>typescript</i><i>playwright</i><i>axe_core</i></div>
                 <span class="wcard-link">VIEW PROJECT ↗</span>
               </div>
             </a>
           </article>
 
           <article class="wcard" data-i="1">
-            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/meetmind" target="_blank" rel="noopener">
-              <div class="wcard-prev prev-meetmind" data-glyph="FIG.02"></div>
+            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/polaris-window" target="_blank" rel="noopener">
+              <div class="wcard-prev prev-gait" data-glyph="FIG.02"></div>
               <div class="wcard-body">
-                <span class="wcard-date">2026 · IN BUILD</span>
-                <h3 class="wcard-title">MEETMIND</h3>
-                <p class="wcard-desc">Self-hosted meeting recorder built on Next.js. Records audio in the browser with a live waveform view, then runs it through Groq's whisper-large-v3 for transcription and Gemini 1.5 Flash for summaries and action items, chunked with a map-reduce pass so long meetings don't blow past a context limit. Ships with a zero-config local mode, JSON storage, mocked pipelines, so it runs with no API keys, and swaps in Supabase Postgres and real model calls once you're ready to deploy.</p>
-                <div class="wcard-tags"><i>supabase</i><i>groq_whisper</i><i>gemini</i></div>
+                <span class="wcard-date">2026 · GLOBAL NOMINEE</span>
+                <h3 class="wcard-title">POLARIS WINDOW</h3>
+                <p class="wcard-desc">Lunar landing site analysis using NASA LOLA elevation data, SPICE ephemerides, and Three.js. NASA Space Apps 2026 Global Nominee, 2nd local in Mountain View.</p>
+                <div class="wcard-tags"><i>python</i><i>three_js</i><i>spice</i></div>
                 <span class="wcard-link">VIEW PROJECT ↗</span>
               </div>
             </a>
           </article>
 
           <article class="wcard" data-i="2">
-            <a class="wcard-tilt" href="https://github.com/PritomKumarPaul/gait_tracking" target="_blank" rel="noopener">
-              <div class="wcard-prev prev-gait" data-glyph="FIG.03"></div>
+            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/MonitorLink" target="_blank" rel="noopener">
+              <div class="wcard-prev prev-dental" data-glyph="FIG.03"></div>
               <div class="wcard-body">
-                <span class="wcard-date">2026 · DEPLOYED</span>
-                <h3 class="wcard-title">GAIT RE-ID</h3>
-                <p class="wcard-desc">Course project extending OpenGait, ByteTrack, and PaddleSeg into an entry-counting pipeline: track a person on video, segment them into silhouettes, extract a gait embedding, match it against other entries with cosine similarity instead of a fixed gallery. Added cross-video identity comparison, a threshold sweep across multiple checkpoints, and parallel processing across GPUs. Settled on GaitBase with a 0.97 cosine threshold. Now running in a UNC Charlotte lab.</p>
-                <div class="wcard-tags"><i>python</i><i>opencv</i><i>ml</i></div>
+                <span class="wcard-date">2026 · RELEASED</span>
+                <h3 class="wcard-title">MONITORLINK</h3>
+                <p class="wcard-desc">Windows secondary-display streaming over LAN using DirectX desktop capture, async WebSockets, and a PyQt6 receiver with real-time frame rate and RTT tracking.</p>
+                <div class="wcard-tags"><i>python</i><i>directx</i><i>websockets</i></div>
                 <span class="wcard-link">VIEW PROJECT ↗</span>
               </div>
             </a>
           </article>
 
           <article class="wcard" data-i="3">
-            <div class="wcard-tilt">
-              <div class="wcard-prev prev-dna" data-glyph="FIG.04"></div>
+            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/urec-shift-report-simulator" target="_blank" rel="noopener">
+              <div class="wcard-prev prev-urec" data-glyph="FIG.04"></div>
               <div class="wcard-body">
-                <span class="wcard-date">2024 · SHIPPED</span>
-                <h3 class="wcard-title">DNA ERROR SCAN</h3>
-                <p class="wcard-desc">Bioinformatics pipeline built with pysam and BWA that flags likely sequencing errors by comparing aligned DNA reads against reference quality scores. Filtering out low quality base calls before alignment cut the observed error rate by about 13 percent, with reports that visualize where mismatches and indels cluster.</p>
-                <div class="wcard-tags"><i>python</i><i>pysam</i><i>bwa</i></div>
+                <span class="wcard-date">2026</span>
+                <h3 class="wcard-title">UREC SIM</h3>
+                <p class="wcard-desc">Shift-report training simulator with 12 synthetic scenarios across three recreation facilities. Uses Gemini 2.0 Flash via Netlify Functions with an offline scoring fallback.</p>
+                <div class="wcard-tags"><i>react</i><i>netlify</i><i>gemini</i></div>
+                <span class="wcard-link">VIEW PROJECT ↗</span>
               </div>
-            </div>
+            </a>
           </article>
 
           <article class="wcard" data-i="4">
-            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/Dental_Demand_Platform" target="_blank" rel="noopener">
-              <div class="wcard-prev prev-dental" data-glyph="FIG.05"></div>
+            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/anonu-remake" target="_blank" rel="noopener">
+              <div class="wcard-prev prev-anonu" data-glyph="FIG.05"></div>
               <div class="wcard-body">
-                <span class="wcard-date">2026 · SHIPPED</span>
-                <h3 class="wcard-title">DENTAL DEMAND</h3>
-                <p class="wcard-desc">ML dashboard built in Streamlit that ranks counties by dental care demand from CDC PLACES data. Raw CDC data alone gets ranked by a normalized tooth-loss prevalence index; once it's merged with Census variables like income, age, and urban density, it unlocks weighted sliders for full multi-variable inference. The mode switch is automatic, based on which columns are in the uploaded file.</p>
-                <div class="wcard-tags"><i>streamlit</i><i>ml</i><i>cdc_data</i></div>
+                <span class="wcard-date">2024–2026 · REBUILD</span>
+                <h3 class="wcard-title">ANONU</h3>
+                <p class="wcard-desc">Campus discussion app in React Native and Firebase supporting pseudonymous or identified posts with TTL expiry. Original built Dec 2024 to Apr 2025; rebuilt in 2026.</p>
+                <div class="wcard-tags"><i>react_native</i><i>firebase</i><i>firestore</i></div>
                 <span class="wcard-link">VIEW PROJECT ↗</span>
               </div>
             </a>
           </article>
 
           <article class="wcard" data-i="5">
-            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/urec-shift-report-simulator" target="_blank" rel="noopener">
-              <div class="wcard-prev prev-urec" data-glyph="FIG.06"></div>
+            <a class="wcard-tilt" href="https://github.com/Amirtheshwaran/ZeroStutter" target="_blank" rel="noopener">
+              <div class="wcard-prev prev-meetmind" data-glyph="FIG.06"></div>
               <div class="wcard-body">
-                <span class="wcard-date">2026 · SHIPPED</span>
-                <h3 class="wcard-title">UREC SIM</h3>
-                <p class="wcard-desc">Training tool for UREC staff to practice writing shift reports, built with React and Vite on the frontend and Netlify Functions as the serverless backend. Covers 12 scenarios across three real facilities, with forms structured to match the actual system staff use on shift. Reports are scored by Gemini 2.0 Flash on completeness, specificity, tone, and action items, with a local heuristic scorer as a fallback so grading still works with no API key or network.</p>
-                <div class="wcard-tags"><i>react</i><i>vite</i><i>gemini</i></div>
+                <span class="wcard-date">2026 · EXPERIMENTAL</span>
+                <h3 class="wcard-title">ZEROSTUTTER</h3>
+                <p class="wcard-desc">Windows toolkit for reversible process scheduling changes and PresentMon frame-time analysis, reporting percentiles alongside negative and inconclusive test runs.</p>
+                <div class="wcard-tags"><i>powershell</i><i>windows</i><i>presentmon</i></div>
                 <span class="wcard-link">VIEW PROJECT ↗</span>
               </div>
             </a>
@@ -612,20 +623,20 @@ a.wcard-tilt{color:inherit;cursor:pointer}
         <b>AMIRTHESHWARAN NAVANEETHAKRISHNAN</b>
         <span>B. CHENNAI, IN</span>
         <span>NOW / CHARLOTTE, NC</span>
-        <span>STATUS / OPEN TO SDE + GAME DEV ROLES</span>
-        <span>AVAILABLE / MAY 2027 · SOONER FOR REMOTE</span>
+        <span>STATUS / 2027 NEW GRAD SWE &amp; INFRA</span>
+        <span>GRADUATING / MAY 2027</span>
         <span class="about-art" aria-hidden="true"></span>
       </div>
       <div class="about-body rv">
-        <p><b>I go by Amir.</b> The full name is Amirtheshwaran Navaneethakrishnan. It doesn't fit on badges, so most things I make ship under a shorter name.</p>
-        <p>I'm doing my MS in Computer Science at <b>UNC Charlotte</b>, graduating May 2027, with a focus on backend systems and software that has to hold up under real load. Before that I did a BTech in AI &amp; ML from SRM IST Chennai, first class with distinction. In between there was an internship at Drata IT Solutions building Python APIs. 8 endpoints, three third party integrations, and a long tail of backend bugs that taught me more than the endpoints did. I went back to Drata this past summer, June to August 2026, as a Cloud Infrastructure Intern, this time on the other side of the deploy: workloads on GKE and Cloud Run, Terraform for the infrastructure, and the CI/CD that ships it.</p>
-        <p>Most of what I build is full stack: a Java or Python service underneath, a React front end on top, deployed on AWS or Firebase depending on what the project needs. I've shipped 15+ of these, from social apps to ML pipelines to computer vision, and I'd rather ship something smaller that stays up under real users than something bigger that only survives a demo. Still learning something new with most of what I build.</p>
-        <p>Games are the other half of it. Unity and GameMaker mostly, solo or in small teams, and right now that's <b>Service</b>, a first-person horror game I'm building alone. That work lives on its own site, <a class="inline-link" href="https://amirtheshwaran.github.io/gamedev/" target="_blank" rel="noopener">the game dev portfolio</a>, since it wants a different shelf than the backend work.</p>
-        <p class="sig">// currently: SDE and game dev roles, high-impact teams</p>
+        <p><b>I go by Amir.</b> I am pursuing an MS in Computer Science at <b>UNC Charlotte</b> (expected May 2027, GPA 3.66/4.00), after a B.Tech in Computer Science and Engineering (AI &amp; ML) from SRM Institute of Science and Technology (2021 to 2025).</p>
+        <p>At <b>Drata IT Solutions</b>, I worked as a Cloud Infrastructure Intern (Jun to Aug 2026, remote): deployed eight containerized services across Google Cloud, GKE, Compute Engine, and Cloud Run; cut Docker image sizes by 35%; automated Terraform provisioning across three environments from two days to under 30 minutes; lowered CI/CD deploy time from 25 to 10 minutes; and set up centralized logging, monitoring, and audit trails. Earlier as a Junior Backend Developer Intern there (Jul to Nov 2024, remote), I built 8+ Python REST API endpoints, integrated three external APIs, resolved 20+ defects, and shipped 5+ frontend integrations.</p>
+        <p>Since August 2026, I have been a <b>Graduate Teaching Assistant</b> at UNC Charlotte supporting undergraduate frontend web development, reviewing JavaScript and React projects, and helping students debug accessibility and application issues.</p>
+        <p>Recognition includes <b>NASA Space Apps Challenge 2026 Global Nominee</b> (second in local nominations at Mountain View) for Polaris Window, and <b>Ring App Challenge 2026 Finalist</b> (project currently in development). Outside backend and tooling work, I build games in Unity and GameMaker, including <b>Service</b>, on <a class="inline-link" href="https://amirtheshwaran.github.io/gamedev/" target="_blank" rel="noopener">the game dev portfolio</a>.</p>
+        <p class="sig">// open to new grad software, backend, cloud infra, and applied AI roles (May 2027)</p>
         <div class="about-facts">
-          <div class="fact"><b>15+</b><span>PROJECTS SHIPPED</span></div>
-          <div class="fact"><b>02</b><span>DEGREES · BTECH AI/ML + MS CS</span></div>
-          <div class="fact"><b>50+</b><span>REAL USERS ON ANONU</span></div>
+          <div class="fact"><b>3.66</b><span>MS CS GPA · UNCC '27</span></div>
+          <div class="fact"><b>08</b><span>SERVICES · GKE &amp; CLOUD RUN</span></div>
+          <div class="fact"><b>2026</b><span>NASA SPACE APPS NOMINEE</span></div>
         </div>
       </div>
     </div>
@@ -639,13 +650,13 @@ a.wcard-tilt{color:inherit;cursor:pointer}
       <span class="sec-rule"></span>
     </div>
     <div class="skill-rows rv">
-      <div class="skill-row"><span class="skill-cat">LANGUAGES</span><div class="skill-tags"><i>python</i><i>go</i><i>typescript</i><i>javascript</i><i>java</i><i>c_plus_plus</i><i>c_sharp</i><i>dart</i></div></div>
-      <div class="skill-row"><span class="skill-cat">GAMES</span><div class="skill-tags"><i>c_plus_plus</i><i>c_sharp</i><i>unity</i><i>unreal_engine</i><i>ue4</i><i>ue5</i><i>gamemaker</i><i>glsl</i><i>hlsl</i></div></div>
-      <div class="skill-row"><span class="skill-cat">WEB</span><div class="skill-tags"><i>react</i><i>next_js</i><i>spring_boot</i><i>three_js</i><i>node_js</i><i>fastapi</i><i>express</i></div></div>
-      <div class="skill-row"><span class="skill-cat">MOBILE</span><div class="skill-tags"><i>flutter</i><i>riverpod</i><i>react_native</i></div></div>
-      <div class="skill-row"><span class="skill-cat">DATA</span><div class="skill-tags"><i>postgresql</i><i>firebase</i><i>firestore</i><i>supabase</i><i>redis</i><i>mongodb</i></div></div>
-      <div class="skill-row"><span class="skill-cat">AI / ML</span><div class="skill-tags"><i>tensorflow</i><i>opencv</i><i>scikit_learn</i><i>gemini_api</i><i>groq</i></div></div>
-      <div class="skill-row"><span class="skill-cat">INFRA</span><div class="skill-tags"><i>aws</i><i>docker</i><i>github_pages</i><i>netlify</i><i>linux</i><i>git</i></div></div>
+      <div class="skill-row"><span class="skill-cat">LANGUAGES</span><div class="skill-tags"><i>python</i><i>typescript</i><i>javascript</i><i>java</i><i>go</i><i>c_plus_plus</i><i>c_sharp</i><i>powershell</i><i>dart</i></div></div>
+      <div class="skill-row"><span class="skill-cat">CLOUD / INFRA</span><div class="skill-tags"><i>gcp</i><i>gke</i><i>cloud_run</i><i>compute_engine</i><i>terraform</i><i>docker</i><i>ci_cd</i><i>aws</i><i>linux</i><i>git</i></div></div>
+      <div class="skill-row"><span class="skill-cat">WEB / BACKEND</span><div class="skill-tags"><i>react</i><i>next_js</i><i>node_js</i><i>fastify</i><i>fastapi</i><i>vite</i><i>three_js</i><i>netlify_functions</i><i>websockets</i><i>spring_boot</i></div></div>
+      <div class="skill-row"><span class="skill-cat">TESTING / SYS</span><div class="skill-tags"><i>playwright</i><i>axe_core</i><i>directx</i><i>presentmon</i><i>github_actions</i></div></div>
+      <div class="skill-row"><span class="skill-cat">DATA / MOBILE</span><div class="skill-tags"><i>postgresql</i><i>firebase</i><i>firestore</i><i>sqlite</i><i>supabase</i><i>react_native</i><i>flutter</i></div></div>
+      <div class="skill-row"><span class="skill-cat">AI / SCIENCE</span><div class="skill-tags"><i>scikit_learn</i><i>opencv</i><i>gemini_api</i><i>groq</i><i>spice</i><i>numpy</i></div></div>
+      <div class="skill-row"><span class="skill-cat">GAMES</span><div class="skill-tags"><i>unity</i><i>c_sharp</i><i>gamemaker</i><i>unreal_engine</i><i>glsl</i><i>hlsl</i></div></div>
     </div>
   </section>
 
@@ -658,6 +669,8 @@ a.wcard-tilt{color:inherit;cursor:pointer}
       <a class="magnetic" href="https://www.linkedin.com/in/amirtheshn/" target="_blank" rel="noopener"><b>in /</b> linkedin.com/in/amirtheshn ↗</a>
       <a class="magnetic" href="mailto:amirthesh14@gmail.com"><b>mail /</b> amirthesh14@gmail.com ↗</a>
       <a class="magnetic" href="https://amirtheshwaran.github.io/gamedev/" target="_blank" rel="noopener"><b>games /</b> game dev portfolio ↗</a>
+      <a class="magnetic" href="https://steamcommunity.com/id/Rentakun" target="_blank" rel="noopener"><b>steam /</b> Rentakun ↗</a>
+      <a class="magnetic" href="https://www.twitch.tv/renitsun" target="_blank" rel="noopener"><b>twitch /</b> renitsun ↗</a>
       <a class="magnetic" href="resume.pdf" target="_blank" rel="noopener"><b>cv /</b> resume.pdf ↗</a>
     </div>
     <div class="foot-fine rv">
